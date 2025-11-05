@@ -1,0 +1,12 @@
+Id,firstName,lastName,salary,managerId
+123,Joe,Doe,60000,
+124,Martin,Chekov,45000,123
+125,Bob,Ronstad,47000,123
+330,Rahul,Modi,55000,125
+300,Alice,Hasacat,50000,124
+305,Brett,Hardleaf,34000,300
+310,Saul,Goodman,32000,305
+315,Peter,Parker,60000,310
+320,Frodo,Baggins,30000,315
+325,Sam,Gamgee,31000,310
+
